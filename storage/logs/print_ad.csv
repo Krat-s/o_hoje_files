@@ -1954,3 +1954,128 @@ Symbols not available. Dumping unresolved backtrace:
 "
 2026-11-15,19:28:44,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
 2026-11-15,19:29:09,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-17,10:40:50,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6967cd655]
+	(No symbol) [0x7ff6966c4790]
+	(No symbol) [0x7ff696532fb3]
+	(No symbol) [0x7ff696d761e1]
+	(No symbol) [0x7ff696d7643c]
+	(No symbol) [0x7ff696da4337]
+	(No symbol) [0x7ff696566bf1]
+	(No symbol) [0x7ff69654c109]
+	(No symbol) [0x7ff69654d433]
+	(No symbol) [0x7ff696c67041]
+	(No symbol) [0x7ff696c85c76]
+	(No symbol) [0x7ff696c7c340]
+	(No symbol) [0x7ff6968fc9be]
+	(No symbol) [0x7ff6966d2fa5]
+	(No symbol) [0x7ff6966ce2d4]
+	(No symbol) [0x7ff6966ce464]
+	(No symbol) [0x7ff6966b731c]
+	(No symbol) [0x7fffb5b3dda7]
+	(No symbol) [0x7fffb7f19c5c]
+"
+2026-11-17,10:40:52,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-17,10:41:16,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-18,19:30:05,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff65b5d0f25]
+	(No symbol) [0x7ff65b4d1dd0]
+	(No symbol) [0x7ff65b353433]
+	(No symbol) [0x7ff65bb95ff1]
+	(No symbol) [0x7ff65bb9624c]
+	(No symbol) [0x7ff65bbc4647]
+	(No symbol) [0x7ff65b385b01]
+	(No symbol) [0x7ff65b36bea1]
+	(No symbol) [0x7ff65b36d1d3]
+	(No symbol) [0x7ff65ba70f4f]
+	(No symbol) [0x7ff65ba97678]
+	(No symbol) [0x7ff65ba8af68]
+	(No symbol) [0x7ff65b6ee64e]
+	(No symbol) [0x7ff65b4e1713]
+	(No symbol) [0x7ff65b4dc324]
+	(No symbol) [0x7ff65b4dc4b4]
+	(No symbol) [0x7ff65b4c50bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-18,19:30:07,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-18,19:30:31,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-19,12:00:47,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff65b5d0f25]
+	(No symbol) [0x7ff65b4d1dd0]
+	(No symbol) [0x7ff65b353433]
+	(No symbol) [0x7ff65bb95ff1]
+	(No symbol) [0x7ff65bb9624c]
+	(No symbol) [0x7ff65bbc4647]
+	(No symbol) [0x7ff65b385b01]
+	(No symbol) [0x7ff65b36bea1]
+	(No symbol) [0x7ff65b36d1d3]
+	(No symbol) [0x7ff65ba70f4f]
+	(No symbol) [0x7ff65ba97678]
+	(No symbol) [0x7ff65ba8af68]
+	(No symbol) [0x7ff65b6ee64e]
+	(No symbol) [0x7ff65b4e1713]
+	(No symbol) [0x7ff65b4dc324]
+	(No symbol) [0x7ff65b4dc4b4]
+	(No symbol) [0x7ff65b4c50bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-19,12:00:49,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-19,12:01:14,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,00:42:16,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff745150f25]
+	(No symbol) [0x7ff745051dd0]
+	(No symbol) [0x7ff744ed3433]
+	(No symbol) [0x7ff745715ff1]
+	(No symbol) [0x7ff74571624c]
+	(No symbol) [0x7ff745744647]
+	(No symbol) [0x7ff744f05b01]
+	(No symbol) [0x7ff744eebea1]
+	(No symbol) [0x7ff744eed1d3]
+	(No symbol) [0x7ff7455f0f4f]
+	(No symbol) [0x7ff745617678]
+	(No symbol) [0x7ff74560af68]
+	(No symbol) [0x7ff74526e64e]
+	(No symbol) [0x7ff745061713]
+	(No symbol) [0x7ff74505c324]
+	(No symbol) [0x7ff74505c4b4]
+	(No symbol) [0x7ff7450450bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-20,00:42:18,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,00:42:47,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,20:22:38,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff638a50f25]
+	(No symbol) [0x7ff638951dd0]
+	(No symbol) [0x7ff6387d3433]
+	(No symbol) [0x7ff639015ff1]
+	(No symbol) [0x7ff63901624c]
+	(No symbol) [0x7ff639044647]
+	(No symbol) [0x7ff638805b01]
+	(No symbol) [0x7ff6387ebea1]
+	(No symbol) [0x7ff6387ed1d3]
+	(No symbol) [0x7ff638ef0f4f]
+	(No symbol) [0x7ff638f17678]
+	(No symbol) [0x7ff638f0af68]
+	(No symbol) [0x7ff638b6e64e]
+	(No symbol) [0x7ff638961713]
+	(No symbol) [0x7ff63895c324]
+	(No symbol) [0x7ff63895c4b4]
+	(No symbol) [0x7ff6389450bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-20,20:22:40,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,20:23:04,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa

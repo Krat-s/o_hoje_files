@@ -3,8 +3,8 @@
 
 [[ads]]
 id = "ad_1"
-pi = "42392"
-client = "FMMDE (MAIS MOTIVOS)"
+pi = ""
+client = ""
 position = "Principal"
 selector = "section.block-ads:nth-child(2) img[alt='Publicidade']"
 link_selector = 'a[href*="https://www.goiania.go.gov.br/agora/goiania-e-numero-1-do-brasil-em-qualidade-da-educacao"]'
@@ -13,8 +13,8 @@ instagram = ""
 
 [[ads]]
 id = "ad_2"
-pi = "144847"
-client = "GDF"
+pi = ""
+client = ""
 position = "Width"
 selector = "section.block-ads:nth-child(5) img[alt='Publicidade']"
 link_selector = 'a[href*="https://amamentabrasilia.saude.df.gov.br/"]'
@@ -23,11 +23,11 @@ instagram = ""
 
 [[ads]]
 id = "ad_3"
-pi = ""
-client = ""
+pi = "42587"
+client = "GDF"
 position = "Halfpage"
 selector = "div:nth-child(2) img[alt='Publicidade']"
-link_selector = "iframe[src*='']"
+link_selector = 'a[href*="https://www.goiania.go.gov.br/set/"]'
 gif = ""
 instagram = ""
 
@@ -47,6 +47,6 @@ pi = ""
 client = ""
 position = "Halfpage"
 selector = "div:nth-child(2) img[alt='Publicidade']"
-link_selector = ""
+link_selector = "iframe[src*='']"
 gif = ""
 instagram = ""

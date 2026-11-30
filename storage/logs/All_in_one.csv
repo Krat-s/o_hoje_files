@@ -7345,3 +7345,401 @@ Symbols not available. Dumping unresolved backtrace:
 2026-11-15,22:36:18,SUCESSO,gmail.py,take_receivers,Emails copiados
 2026-11-15,22:36:40,SUCESSO,gmail.py,take_receivers,Emails copiados
 2026-11-15,22:37:01,SUCESSO,gmail.py,take_receivers,Emails copiados
+2026-11-16,16:29:27,SUCESSO,gmail.py,take_receivers,Emails copiados
+2026-11-16,16:30:43,SUCESSO,gmail.py,take_receivers,Emails copiados
+2026-11-16,16:46:42,SUCESSO,gmail.py,take_receivers,Emails copiados
+2026-11-16,16:46:52,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:47:00,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:47:07,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,16:47:17,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:47:25,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:47:33,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,16:47:42,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:47:51,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:47:58,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,16:48:07,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:48:16,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:48:23,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,16:48:33,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,16:48:41,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:56:38,SUCESSO,gmail.py,take_receivers,Emails copiados
+2026-11-16,17:56:48,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:56:56,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:57:03,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:57:13,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:57:21,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:57:29,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:57:38,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:57:47,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:57:54,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:58:03,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:58:12,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:58:19,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:58:29,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:58:37,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:58:44,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:58:54,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:59:01,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:59:11,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:59:19,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:59:26,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,17:59:36,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:59:44,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,17:59:52,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:00:01,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:00:10,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:00:17,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:00:26,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:00:35,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:00:42,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:00:52,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:01:00,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:01:07,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:01:17,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:01:24,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:01:34,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:01:42,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:01:49,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:01:59,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:02:07,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:02:15,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:02:24,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:02:33,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:02:40,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:02:49,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:02:58,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:03:05,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:03:15,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:03:23,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:03:30,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:03:40,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:03:47,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:03:57,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:04:05,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:04:12,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:04:22,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:04:30,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:04:38,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:04:47,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:04:56,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:05:03,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:05:12,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:05:21,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:05:28,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:05:38,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:05:46,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:05:53,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,18:06:03,SUCESSO,gmail.py,send_for_graphic,Rascunhos para gráfica criados
+2026-11-16,18:06:10,SUCESSO,gmail.py,send_emails_to_readers,Rascunhos para leitore criados
+2026-11-16,20:59:58,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-16,21:01:55,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-16,21:03:53,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-16,21:05:50,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-16,21:07:48,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-16,21:09:45,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-16,21:11:42,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-16,21:13:40,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-16,21:15:37,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-17,10:40:50,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6967cd655]
+	(No symbol) [0x7ff6966c4790]
+	(No symbol) [0x7ff696532fb3]
+	(No symbol) [0x7ff696d761e1]
+	(No symbol) [0x7ff696d7643c]
+	(No symbol) [0x7ff696da4337]
+	(No symbol) [0x7ff696566bf1]
+	(No symbol) [0x7ff69654c109]
+	(No symbol) [0x7ff69654d433]
+	(No symbol) [0x7ff696c67041]
+	(No symbol) [0x7ff696c85c76]
+	(No symbol) [0x7ff696c7c340]
+	(No symbol) [0x7ff6968fc9be]
+	(No symbol) [0x7ff6966d2fa5]
+	(No symbol) [0x7ff6966ce2d4]
+	(No symbol) [0x7ff6966ce464]
+	(No symbol) [0x7ff6966b731c]
+	(No symbol) [0x7fffb5b3dda7]
+	(No symbol) [0x7fffb7f19c5c]
+"
+2026-11-17,10:40:52,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-17,10:41:16,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-18,19:30:05,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff65b5d0f25]
+	(No symbol) [0x7ff65b4d1dd0]
+	(No symbol) [0x7ff65b353433]
+	(No symbol) [0x7ff65bb95ff1]
+	(No symbol) [0x7ff65bb9624c]
+	(No symbol) [0x7ff65bbc4647]
+	(No symbol) [0x7ff65b385b01]
+	(No symbol) [0x7ff65b36bea1]
+	(No symbol) [0x7ff65b36d1d3]
+	(No symbol) [0x7ff65ba70f4f]
+	(No symbol) [0x7ff65ba97678]
+	(No symbol) [0x7ff65ba8af68]
+	(No symbol) [0x7ff65b6ee64e]
+	(No symbol) [0x7ff65b4e1713]
+	(No symbol) [0x7ff65b4dc324]
+	(No symbol) [0x7ff65b4dc4b4]
+	(No symbol) [0x7ff65b4c50bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-18,19:30:07,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-18,19:30:31,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-18,23:17:41,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-18,23:19:38,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-18,23:21:35,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-18,23:23:33,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-18,23:25:30,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-18,23:27:28,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-18,23:29:25,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-18,23:31:22,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-18,23:33:20,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-19,12:00:47,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff65b5d0f25]
+	(No symbol) [0x7ff65b4d1dd0]
+	(No symbol) [0x7ff65b353433]
+	(No symbol) [0x7ff65bb95ff1]
+	(No symbol) [0x7ff65bb9624c]
+	(No symbol) [0x7ff65bbc4647]
+	(No symbol) [0x7ff65b385b01]
+	(No symbol) [0x7ff65b36bea1]
+	(No symbol) [0x7ff65b36d1d3]
+	(No symbol) [0x7ff65ba70f4f]
+	(No symbol) [0x7ff65ba97678]
+	(No symbol) [0x7ff65ba8af68]
+	(No symbol) [0x7ff65b6ee64e]
+	(No symbol) [0x7ff65b4e1713]
+	(No symbol) [0x7ff65b4dc324]
+	(No symbol) [0x7ff65b4dc4b4]
+	(No symbol) [0x7ff65b4c50bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-19,12:00:49,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-19,12:01:14,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-19,23:29:28,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-19,23:31:25,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-19,23:33:22,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-19,23:35:20,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-19,23:37:17,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-19,23:39:14,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-19,23:41:12,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-19,23:43:09,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-19,23:45:07,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-20,00:42:16,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff745150f25]
+	(No symbol) [0x7ff745051dd0]
+	(No symbol) [0x7ff744ed3433]
+	(No symbol) [0x7ff745715ff1]
+	(No symbol) [0x7ff74571624c]
+	(No symbol) [0x7ff745744647]
+	(No symbol) [0x7ff744f05b01]
+	(No symbol) [0x7ff744eebea1]
+	(No symbol) [0x7ff744eed1d3]
+	(No symbol) [0x7ff7455f0f4f]
+	(No symbol) [0x7ff745617678]
+	(No symbol) [0x7ff74560af68]
+	(No symbol) [0x7ff74526e64e]
+	(No symbol) [0x7ff745061713]
+	(No symbol) [0x7ff74505c324]
+	(No symbol) [0x7ff74505c4b4]
+	(No symbol) [0x7ff7450450bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-20,00:42:18,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,00:42:47,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,20:22:38,ERRO,print_ad.py,print_task,"Falha ao salvar imagem: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff638a50f25]
+	(No symbol) [0x7ff638951dd0]
+	(No symbol) [0x7ff6387d3433]
+	(No symbol) [0x7ff639015ff1]
+	(No symbol) [0x7ff63901624c]
+	(No symbol) [0x7ff639044647]
+	(No symbol) [0x7ff638805b01]
+	(No symbol) [0x7ff6387ebea1]
+	(No symbol) [0x7ff6387ed1d3]
+	(No symbol) [0x7ff638ef0f4f]
+	(No symbol) [0x7ff638f17678]
+	(No symbol) [0x7ff638f0af68]
+	(No symbol) [0x7ff638b6e64e]
+	(No symbol) [0x7ff638961713]
+	(No symbol) [0x7ff63895c324]
+	(No symbol) [0x7ff63895c4b4]
+	(No symbol) [0x7ff6389450bc]
+	(No symbol) [0x7ffa0cb3dda7]
+	(No symbol) [0x7ffa0daf9c5c]
+"
+2026-11-20,20:22:40,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,20:23:04,RELATÓRIO,print_ad.py,print_task,Drive fechado após execução da tarefa
+2026-11-20,20:25:16,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-20,20:27:13,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-20,20:29:11,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-20,20:31:08,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-20,20:33:06,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-20,20:35:03,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-20,20:37:00,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-20,20:38:58,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-20,20:40:55,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-23,22:17:48,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-23,22:19:45,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-23,22:21:43,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-23,22:23:40,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-23,22:25:37,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-23,22:27:35,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-23,22:29:32,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-23,22:31:30,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-23,22:33:27,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-24,23:12:05,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-24,23:12:52,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-24,23:15:04,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-24,23:17:01,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-24,23:18:59,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-24,23:20:56,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-24,23:22:53,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-24,23:24:51,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-24,23:26:48,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-24,23:28:46,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-24,23:30:43,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-25,22:27:56,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-25,22:29:55,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-25,22:31:52,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-25,22:33:49,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-25,22:35:47,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-25,22:37:44,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-25,22:39:42,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-25,22:41:39,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-25,22:43:36,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-26,22:23:22,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-26,22:25:20,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-26,22:27:17,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-26,22:29:15,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-26,22:31:12,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-26,22:33:09,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-26,22:35:07,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-26,22:37:04,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-26,22:39:01,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-27,22:59:51,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-27,23:01:48,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-27,23:03:45,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-27,23:05:43,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-27,23:07:40,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-27,23:09:38,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-27,23:11:35,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-27,23:13:32,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-27,23:15:30,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-29,20:52:02,SUCESSO,wedding.py,wedding,Paginas 13_16 casadas
+2026-11-29,20:53:59,SUCESSO,wedding.py,wedding,Paginas 14_15 casadas
+2026-11-29,20:55:57,SUCESSO,wedding.py,wedding,Paginas 17_20 casadas
+2026-11-29,20:57:54,SUCESSO,wedding.py,wedding,Paginas 10_11 casadas
+2026-11-29,20:59:52,SUCESSO,wedding.py,wedding,Paginas 9_12 casadas
+2026-11-29,21:01:49,SUCESSO,wedding.py,wedding,Paginas 3_6 casadas
+2026-11-29,21:03:46,SUCESSO,wedding.py,wedding,Paginas 4_5 casadas
+2026-11-29,21:05:44,SUCESSO,wedding.py,wedding,Paginas 2_7 casadas
+2026-11-29,21:07:41,SUCESSO,wedding.py,wedding,Paginas 1_8 casadas
+2026-11-29,22:08:18,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:09:18,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:09:19,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7336 - Segunda-feira criada
+2026-11-29,22:17:03,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.336, Segunda-feira criado"
+2026-11-29,22:17:05,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:18:05,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:18:05,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7337 - Terça-feira criada
+2026-11-29,22:25:49,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.337, Terça-feira criado"
+2026-11-29,22:25:51,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:26:51,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:26:52,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7338 - Quarta-feira criada
+2026-11-29,22:34:35,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.338, Quarta-feira criado"
+2026-11-29,22:34:37,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:35:37,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:35:38,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7339 - Quinta-feira criada
+2026-11-29,22:43:22,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.339, Quinta-feira criado"
+2026-11-29,22:43:24,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:44:24,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:44:24,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7340 - Sexta-feira criada
+2026-11-29,22:52:08,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.340, Sexta-feira criado"
+2026-11-29,22:52:10,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:53:10,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,22:53:11,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7341-2 - Fim de semana criada
+2026-11-29,23:00:54,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.341-2, Fim de semana criado"
+2026-11-29,23:00:57,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:01:57,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:01:57,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7343 - Segunda-feira criada
+2026-11-29,23:09:41,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.343, Segunda-feira criado"
+2026-11-29,23:09:43,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:10:43,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:10:44,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7344 - Terça-feira criada
+2026-11-29,23:18:27,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.344, Terça-feira criado"
+2026-11-29,23:18:29,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:19:29,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:19:30,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7345 - Quarta-feira criada
+2026-11-29,23:27:14,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.345, Quarta-feira criado"
+2026-11-29,23:27:16,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:28:16,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:28:16,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7346 - Quinta-feira criada
+2026-11-29,23:36:00,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.346, Quinta-feira criado"
+2026-11-29,23:36:02,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:37:02,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:37:03,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7347 - Sexta-feira criada
+2026-11-29,23:44:47,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.347, Sexta-feira criado"
+2026-11-29,23:44:49,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:45:49,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:45:49,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7348-9 - Fim de semana criada
+2026-11-29,23:53:33,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.348-9, Fim de semana criado"
+2026-11-29,23:53:35,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:54:35,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-29,23:54:36,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7350 - Segunda-feira criada
+2026-11-30,00:02:19,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.350, Segunda-feira criado"
+2026-11-30,00:03:11,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:04:11,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:04:12,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7351 - Terça-feira criada
+2026-11-30,00:11:56,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.351, Terça-feira criado"
+2026-11-30,00:11:58,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:12:48,ERRO,file_manager.py,auto_folders,FileManager-auto_folders: erro ao criar pasta: 7352 - Quarta-feira: Timeout aguardando condição: 'Specific folder is open'
+2026-11-30,00:20:30,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.352, Quarta-feira criado"
+2026-11-30,00:20:34,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:21:35,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:21:35,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7353 - Quinta-feira criada
+2026-11-30,00:29:19,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.353, Quinta-feira criado"
+2026-11-30,00:29:23,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:30:23,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:30:24,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7354 - Sexta-feira criada
+2026-11-30,00:38:08,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.354, Sexta-feira criado"
+2026-11-30,00:38:12,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:39:12,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:39:13,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7355-6 - Fim de semana criada
+2026-11-30,00:46:56,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.355-6, Fim de semana criado"
+2026-11-30,00:47:01,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:48:01,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:48:01,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7357 - Segunda-feira criada
+2026-11-30,00:55:45,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.357, Segunda-feira criado"
+2026-11-30,00:55:49,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:56:50,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,00:56:50,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7358 - Terça-feira criada
+2026-11-30,01:04:34,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.358, Terça-feira criado"
+2026-11-30,01:04:38,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:05:38,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:05:39,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7359 - Quarta-feira criada
+2026-11-30,01:13:23,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.359, Quarta-feira criado"
+2026-11-30,01:13:27,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:14:27,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:14:28,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7360 - Quinta-feira criada
+2026-11-30,01:22:12,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.360, Quinta-feira criado"
+2026-11-30,01:22:16,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:23:16,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:23:17,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7361 - Sexta-feira criada
+2026-11-30,01:31:01,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.361, Sexta-feira criado"
+2026-11-30,01:31:05,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:32:05,SUCESSO,file_manager.py,open_main_folder,FileManager: Open_main_folder
+2026-11-30,01:32:06,SUCESSO,file_manager.py,auto_folders,FileManager-auto_folders: pasta 7362-3 - Fim de semana criada
+2026-11-30,01:39:49,SUCESSO,billhead_editions.py,auto_billhead_editions,"billhead_editions: modelos da edição 7.362-3, Fim de semana criado"

@@ -8,8 +8,7 @@ import shared.data_sync.data_edition_sync as desync
 from shared.logging.logs import log
 
 # ------------------------------------------------------------------------- Settings
-pg.PAUSE = 1
-pg.FAILSAFE = True
+pg.PAUSE = 0.5
 
 # ------------------------------------------------------------------------- Functions
 
@@ -21,7 +20,7 @@ def take_receivers():
         time.sleep(1.2)
         pg.click(cfg.center_x, cfg.center_y)
         pg.hotkey('ctrl', 'o')
-        pg.write('storage\\data\\emails_alterado.csv')
+        pg.write(r'%USERPROFILE%\Documents\Github\o_hoje_files\storage\data\emails_alterado.csv')
         pg.press('enter')
         time.sleep(0.5)
         pg.click(cfg.center_x, cfg.center_y)

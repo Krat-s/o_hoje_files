@@ -14,11 +14,11 @@ from watchdog.events import FileSystemEventHandler
 
 # ==================== CONFIGURAÇÃO ====================
 # Pasta onde os arquivos chegam (os originais FICAM aqui, intocados)
-PASTA_PARA_MONITORAR = r"C:\Users\terravista.JORNALOHOJE\Downloads\0 - word_para_converter"
+PASTA_PARA_MONITORAR = Path.home() / "Downloads/word_converter"
 
 # Pasta onde os convertidos (M1 - ..., M2 - ...) são gravados.
 # Precisa ser DIFERENTE da pasta monitorada.
-PASTA_SAIDA = r"C:\Users\terravista.JORNALOHOJE\Downloads"
+PASTA_SAIDA = Path.home() / "Downloads"
 
 # Motor de conversão:
 #   "libreoffice" -> usa o LibreOffice (não precisa de Word)
@@ -333,3 +333,4 @@ def _watch_folder_converter():
 
 if __name__ == "__main__":
     _watch_folder_converter()
+    # print(PASTA_PARA_MONITORAR)
